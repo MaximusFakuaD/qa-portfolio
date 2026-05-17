@@ -53,7 +53,7 @@
 - Получил практический опыт работы в большой команде: обсуждение серых зон, совместное принятие решений, помощь коллегам при нехватке времени
 
 **Артефакты:**
-- 📄 [Мой личный отчёт о работе (Google Docs)]([https://docs.google.com/document/d/143DlFmufjwY1WUVr-kMN_29YViEikR1qtQZUpO4YZ-8/edit?usp=sharing])
+- 📄 [Личный отчёт о работе](https://docs.google.com/document/d/143DlFmufjwY1WUVr-kMN_29YViEikR1qtQZUpO4YZ-8/edit?usp=sharing) — включает ссылки на тестовую документацию и баг-репорты
 
 ---
 
@@ -72,7 +72,7 @@
 - Несмотря на отсутствие блокирующих и критических багов, сформулированы рекомендации по исправлению багов высокого приоритета перед релизом
 
 **Артефакты:**
-- 📄 [Отчёт о тестировании (Google Docs)]([https://docs.google.com/document/d/1LfedtyOyppvZru50fqAnvB81JFQT1iPiCmFuciIEI1k/edit?usp=sharing])
+- 📄 [Отчёт о тестировании](https://docs.google.com/document/d/1LfedtyOyppvZru50fqAnvB81JFQT1iPiCmFuciIEI1k/edit?usp=sharing) — включает ссылки на тест-кейсы, чек-лист и баг-репорты
 
 ---
 
@@ -90,7 +90,7 @@
 - Продемонстрировано умение локализовать дефекты на стыке фронтенда и бэкенда с использованием DevTools
 
 **Артефакты:**
-- 📄 [Отчёт о тестировании (Google Docs)]([https://docs.google.com/document/d/1YT7JVQiR79VIL2_StTU-aSOfzvXecejXkou7wltybE0/edit?usp=sharing])
+- 📄 [Отчёт о тестировании](https://docs.google.com/document/d/1YT7JVQiR79VIL2_StTU-aSOfzvXecejXkou7wltybE0/edit?usp=sharing) — включает ссылки на коллекцию Postman и баг-репорты
 
 ---
 
@@ -110,7 +110,7 @@
 - Сформулирована рекомендация о неготовности продукта к релизу с указанием конкретных критических багов и шагов по доработке
 
 **Артефакты:**
-- 📄 [Отчёт о тестировании (Google Docs)]([https://docs.google.com/document/d/1XkF9IvMx0j1yLjxMSad5t85iHSyR1X-HOS09jin2ecU/edit?usp=sharing])
+- 📄 [Отчёт о тестировании](https://docs.google.com/document/d/1XkF9IvMx0j1yLjxMSad5t85iHSyR1X-HOS09jin2ecU/edit?usp=sharing) — включает ссылки на mindmap, тест-кейсы, баг-репорты и скриншоты
 
 ---
 
@@ -129,7 +129,7 @@
 - Получен первый опыт командной работы: распределение задач, совместные обсуждения, написание общего отчёта
 
 **Артефакты:**
-- 📄 [Отчёт о тестировании (Google Docs)]([https://docs.google.com/document/d/14DRFOB_rjpxyxU0I2eRkmZ65rzzrrCCcoT253dKXVVs/edit?usp=sharing])
+- 📄 [Отчёт о тестировании](https://docs.google.com/document/d/14DRFOB_rjpxyxU0I2eRkmZ65rzzrrCCcoT253dKXVVs/edit?usp=sharing) — включает ссылки на чек-листы и баг-репорты
 
 ---
 
@@ -137,16 +137,16 @@
 
 В процессе обучения я также освоил написание автотестов на Python и работу с SQL:
 
-- [Репозиторий с автотестами]([https://github.com/MaximusFakuaD/api_stand_tests]) — примеры тестов на позитивные и негативные сценарии с использованием Python + Pytest + Requests
-- [Репозиторий с финальным проектом по автоматизации]([https://github.com/MaximusFakuaD/praktikum-scooter-rent]) — автоматизация API Яндекс.Самокат: создание заказа и получение по треку
+- [Репозиторий с автотестами](https://github.com/MaximusFakuaD/api_stand_tests) — примеры тестов на позитивные и негативные сценарии с использованием Python + Pytest + Requests
+- [Репозиторий с финальным проектом по автоматизации](https://github.com/MaximusFakuaD/praktikum-scooter-rent) — автоматизация API Яндекс.Самокат: создание заказа и получение по треку
 
 ---
 
 ## 📞 Контакты
 
-- 📧 Email: [[londalork@gmail.com]]
-- 📱 Telegram: [[@Londalius]]
-- 🐙 GitHub: [[https://github.com/MaximusFakuaD]]
+- 📧 Email: [londalork@gmail.com](mailto:londalork@gmail.com)
+- 📱 Telegram: [@Londalius](https://t.me/Londalius)
+- 🐙 GitHub: [ https://github.com/MaximusFakuaD]( https://github.com/MaximusFakuaD) 
 
 ---
 
