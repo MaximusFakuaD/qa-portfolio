@@ -34,7 +34,7 @@
 - Сформулирована рекомендация о неготовности продукта к релизу на основе системного анализа дефектов
 
 **Артефакты:**
-- 📄 [Отчёт о тестировании (Google Docs)]([https://docs.google.com/document/d/1x0kejZzjX7t4ZeQ8CorJrtQz38ihE1oK9g-fX5aK7OE/edit?usp=sharing])
+- 📄 [Отчёт о тестировании]([[ссылка](https://docs.google.com/document/d/1x0kejZzjX7t4ZeQ8CorJrtQz38ihE1oK9g-fX5aK7OE/edit?usp=sharing)]) — включает ссылки на чек-листы, баг-репорты и скриншоты
 
 ---
 
